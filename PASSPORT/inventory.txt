@@ -1,0 +1,165 @@
+МОЙ ОТЧЕТ
+Отчёт сформирован: Wed Dec 23 14:03:27 MSK 2026
+Формат отчёта: v5
+Скрипт запущен от: agent
+ 
+=== Дата формирования ===
+Wed Dec 23 14:03:26 MSK 2026
+=== Имя хоста ===
+e84a322b8e38
+=== Имя пользователя, выполняющего скрипт ===
+agent
+=== Активные пользователи ===
+(нет данных)
+=== Текущий каталог ===
+/workspace/scratch/PASSPORT/tmp/run.ogvwuR
+=== Список файлов в текущем каталоге ===
+date.tmp
+hostname.tmp
+ls.tmp
+pwd.tmp
+who.tmp
+whoami.tmp
+=== Название и версия ядра, разрядность системы ===
+6.18.64 x86_64
+=== Версия ОС ===
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+=== Модель и частота процессора ===
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C 
+=== Количество логических ядер ===
+CPU(s):                                  3
+=== Размеры кэша процессора по уровням ===
+L1d cache:                               96 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                4 MiB (2 instances)
+L3 cache:                                260 MiB (1 instance)
+=== Объем физической памяти ===
+Total online memory:               10G
+=== Модель материнской платы ===
+(нет данных)
+=== Версия и дата выпуска BIOS ===
+(нет данных)
+=== Устройства, подключенные к шине PCI ===
+(нет данных)
+=== Пользователи (UID >= 1000 и root) ===
+--- root ---
+  UID: 0
+  Группы: root
+  Смена пароля: 
+  Последний вход: (lastlog2 не установлен)
+--- nobody ---
+  UID: 65534
+  Группы: nogroup
+  Смена пароля: 
+  Последний вход: (lastlog2 не установлен)
+--- agent ---
+  UID: 1000
+  Группы: agent
+  Смена пароля: 
+  Последний вход: (lastlog2 не установлен)
+--- dockerd ---
+  UID: 2000
+  Группы: dockerd
+  Смена пароля: 
+  Последний вход: (lastlog2 не установлен)
+=== Параметры sshd ===
+(нет данных)
+=== Топ-5 процессов по потреблению памяти ===
+    PID    PPID USER     %MEM COMMAND
+   6992    6969 nobody    4.0 mysqld
+    323     274 nobody    0.7 dockerd
+   7314    7215 nobody    0.5 apache2
+   7315    7215 nobody    0.4 apache2
+   7215    7192 nobody    0.4 apache2
+=== Подозрительные учетные записи ===
+Не удалось прочитать /etc/shadow
+=== Файлы с SUID в /usr/bin и /usr/sbin ===
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/bin/fusermount3
+/usr/bin/gpasswd
+/usr/bin/mount
+/usr/bin/newgrp
+/usr/bin/orbit-chromium-theme
+/usr/bin/passwd
+/usr/bin/su
+/usr/bin/umount
+=== Физические диски ===
+ram0     4M 
+ram1     4M 
+ram2     4M 
+ram3     4M 
+ram4     4M 
+ram5     4M 
+ram6     4M 
+ram7     4M 
+ram8     4M 
+ram9     4M 
+ram10    4M 
+ram11    4M 
+ram12    4M 
+ram13    4M 
+ram14    4M 
+ram15    4M 
+vda      8G 
+pmem0 14.8G 
+
+ram0: сектор=? байт, секторов=?
+ram1: сектор=? байт, секторов=?
+ram2: сектор=? байт, секторов=?
+ram3: сектор=? байт, секторов=?
+ram4: сектор=? байт, секторов=?
+ram5: сектор=? байт, секторов=?
+ram6: сектор=? байт, секторов=?
+ram7: сектор=? байт, секторов=?
+ram8: сектор=? байт, секторов=?
+ram9: сектор=? байт, секторов=?
+ram10: сектор=? байт, секторов=?
+ram11: сектор=? байт, секторов=?
+ram12: сектор=? байт, секторов=?
+ram13: сектор=? байт, секторов=?
+ram14: сектор=? байт, секторов=?
+ram15: сектор=? байт, секторов=?
+vda: сектор=? байт, секторов=?
+pmem0: сектор=? байт, секторов=?
+=== Разделы ===
+
+
+=== Файловые системы ===
+vda         8G
+pmem0    14.8G
+
+overlay        overlay  7.9G  6.4G  1.1G  86% /
+tmpfs          tmpfs    4.9G     0  4.9G   0% /dev
+tmpfs          tmpfs    512M  252K  512M   1% /run
+tmpfs          tmpfs    1.0M  4.0K 1020K   1% /run/codex-runtime-secrets
+tmpfs          tmpfs    2.0M   12K  2.0M   1% /run/codex
+tmpfs          tmpfs    1.0M  112K  912K  11% /run/codex-ssh
+tmpfs          tmpfs     16M     0   16M   0% /run/lock
+tmpfs          tmpfs     64M     0   64M   0% /dev/tty
+tmpfs          tmpfs    4.9G     0  4.9G   0% /tmp/codex-daemon-1000
+tmpfs          tmpfs    4.9G     0  4.9G   0% /workspace/.git
+tmpfs          tmpfs    4.9G     0  4.9G   0% /workspace/.agents
+tmpfs          tmpfs    4.9G     0  4.9G   0% /workspace/.codex
+tmpfs          tmpfs    4.9G     0  4.9G   0% /workspace/.aws
+tmpfs          tmpfs    4.9G     0  4.9G   0% /tmp/.git
+tmpfs          tmpfs    4.9G     0  4.9G   0% /tmp/.agents
+tmpfs          tmpfs    4.9G     0  4.9G   0% /tmp/.codex
+tmpfs          tmpfs    4.9G     0  4.9G   0% /tmp/.aws
+=== Точки монтирования ===
+
+=== LVM ===
+LVM не используется
+=== Docker ===
+Клиент: 29.9.2  Сервер: 29.9.2
+Образы (репозиторий, тег, ID, размер):
+wordpress-lab	6.8-php8.3-apache	5ac6dcc3f990	726MB
+mysql-lab	8.0	640a1f204d2c	770MB
+my-ubuntu	1.0	049f29dbb81d	80.2MB
+nginx	latest	55a13bb4bd5f	164MB
+ubuntu	24.04	6226d003cc97	78.2MB
+ubuntu	latest	6226d003cc97	78.2MB
+hello-world	latest	e2ac70e7319a	10.1kB
+Контейнеры (ID, имя, образ, статус, порты):
+6c6970774612	wp_web	wordpress-lab:6.8-php8.3-apache	Up 16 seconds	127.0.0.1:8080->80/tcp
+0818c772f979	wp_db	mysql-lab:8.0	Up 39 seconds	3306/tcp, 33060/tcp
